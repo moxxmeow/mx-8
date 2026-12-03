@@ -1,5 +1,5 @@
 # MX-8
-MX-8 is an encryption algorithm written in Rust using 4 layers of encryption (including AES-256) to ensure security.
+MX-8 is an encryption algorithm written in Rust using 4 layers of encryption (including AES-256).
 
 Available builds:
 JavaScript for the browser: m8_x_js
